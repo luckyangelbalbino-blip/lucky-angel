@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LuckyBytes — Portfolio</title>
+    <!-- Bootstrap provides the responsive navigation, grid, buttons, and utility classes. -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -563,14 +565,19 @@
     <!-- Header & Nav -->
     <header>
         <div class="container">
-            <nav>
-                <ul class="nav-links">
-                    <li><a href="#home" class="nav-link active">Home</a></li>
-                    <li><a href="#work" class="nav-link">Work</a></li>
-                    <li><a href="#about-site" class="nav-link">About Website</a></li>
-                    <li><a href="#credibility" class="nav-link">Credibility</a></li>
-                    <li><a href="#info" class="nav-link">Contact</a></li>
-                </ul>
+            <nav class="navbar navbar-expand-md navbar-dark" aria-label="Primary navigation">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#portfolioNavigation" aria-controls="portfolioNavigation" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="portfolioNavigation">
+                    <ul class="nav-links navbar-nav ms-auto">
+                        <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                        <li class="nav-item"><a href="#work" class="nav-link">Work</a></li>
+                        <li class="nav-item"><a href="#about-site" class="nav-link">About Website</a></li>
+                        <li class="nav-item"><a href="#credibility" class="nav-link">Credibility</a></li>
+                        <li class="nav-item"><a href="#info" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
             </nav>
         </div>
     </header>
@@ -602,10 +609,10 @@
         <!-- 2. Selected Work -->
         <section id="work">
             <h2 class="section-title">01 / Selected Work</h2>
-            <div class="work-grid">
+            <div class="work-grid row g-4">
                 
                 <!-- Project 1 -->
-                <div class="work-item">
+                <div class="work-item card col-12 border-0">
                     <div class="work-img-wrapper">
                         <img src="Myprofile.png" alt="Lucky Angel Balbino profile and portfolio work" width="1024" height="572" loading="eager" decoding="async">
                     </div>
@@ -614,7 +621,7 @@
                 </div>
 
                 <!-- Project 2 -->
-                <div class="work-item">
+                <div class="work-item card col-12 border-0">
                     <div class="work-img-wrapper">
                         <img src="mywork.png" alt="Data management and analytics work" width="736" height="412" loading="lazy" decoding="async">
                     </div>
@@ -720,6 +727,9 @@
             <p>&copy; 2026 Lucky Angel D. Balbino. All rights reserved.</p>
         </div>
     </footer>
+
+    <!-- Bootstrap bundle powers the accessible mobile navigation. -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 
     <!-- JavaScript for Interactivity -->
     <script>
